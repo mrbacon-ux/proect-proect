@@ -1,0 +1,348 @@
+@import url("https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+}
+
+section {
+    margin-bottom: 64px;
+}
+
+header {
+    background-color: #538183;
+    padding: 24px;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    z-index: 100;
+    top: 0;
+    left: 0;
+    right: 0;
+}
+
+.logo {
+    display: flex;
+    gap: 12px;
+    font-size: 24px;
+    font-family: "Pinyon Script", cursive;
+}
+
+.logo-gamepad {
+    animation: logo 4s infinite;
+}
+
+nav {
+    gap: 20px;
+    display: flex;
+    align-items: center;
+}
+
+nav a {
+    color: #fff;
+    font-size: 22px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s ease-in;
+}
+
+nav a:hover {
+    color: #faebd7;
+}
+
+.hero-section {
+    height: 100vh;
+    width: 100%;
+    background-image: url(../images/studio.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.hero-content {
+    background-color: #538183;
+    max-width: 800px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    color: #fff;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 36px;
+    box-shadow:
+        rgba(0, 0, 0, 0.25) 0px 54px 55px,
+        rgba(0, 0, 0, 0.12) 0px -12px 30px,
+        rgba(0, 0, 0, 0.12) 0px 4px 6px,
+        rgba(0, 0, 0, 0.17) 0px 12px 13px,
+        rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+
+.subtitle {
+    font-size: 24px;
+    font-weight: 600;
+    font-style: italic;
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: 600;
+    font-family: "Pinyon Script", cursive;
+}
+
+.hero-text {
+    font-size: 20px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.hero-btn {
+    background-color: #fff;
+    padding: 12px 18px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: #6ca564;
+    font-weight: 600;
+    transition: 0.3s ease-in;
+}
+
+.hero-btn:hover {
+    transform: scale(1.05);
+}
+
+.games-section {
+    max-width: 1920px;
+    width: 96%;
+    margin: 0 auto;
+}
+
+.game-subtitle {
+    font-size: 24px;
+    font-style: italic;
+    font-weight: 500;
+}
+
+.game-text-box {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    align-items: center;
+}
+
+.game-title {
+    color: #6ca564;
+    font-weight: 700;
+    font-size: 48px;
+    text-transform: uppercase;
+    font-style: italic;
+}
+
+.game-text {
+    color: #6ca564;
+    font-size: 14px;
+}
+
+.card-title {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.game-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    margin-top: 48px;
+}
+
+.games-card {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    transition: all 0.4s ease;
+    position: relative;
+}
+
+.games-card:hover {
+    transform: translateY(-6px);
+}
+
+h3 {
+    color: #6ca564;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.price {
+    color: rgb(3, 68, 3);
+    font-weight: 600;
+}
+
+.games-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    transition: all 0.4s ease-out;
+}
+
+.games-card:hover img {
+    transform: scale(1.05);
+}
+
+.new {
+    position: absolute;
+    top: 24px;
+    left: 24px;
+    color: rgb(234, 255, 0);
+    font-weight: 600;
+    background-color: #bf00ff;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+
+.card-content {
+    padding: 16px;
+}
+
+.download-btn {
+    background-color: #538183;
+    color: #fff;
+    text-align: center;
+    padding: 8px 16px;
+    margin-top: 16px;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: all 0.4s ease-in;
+    cursor: pointer;
+}
+
+.download-btn:hover {
+    background-color: #fff;
+    border: 2px solid #538183;
+    color: rgb(132, 238, 130);
+}
+
+
+.contact-section {
+    margin-top: 64px;
+    padding: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 64px;
+}
+
+.contact-info {
+    flex: 1;
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.contact-subtitle {
+    color: #6db674;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.contact-title {
+    font-size: 36px;
+    font-weight: 600;
+    font-style: italic;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.contact-text {
+    line-height: 1.5;
+}
+
+.contact-form {
+    flex: 1;
+    box-shadow:
+        rgba(50, 50, 93, 0.25) 0px 6px 12px -2px,
+        rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 36px 64px;
+    border-radius: 10px;
+}
+
+.form-title {
+    text-align: center;
+    font-size: 20px;
+}
+
+.contact-form p {
+    text-align: center;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 15px;
+    border-radius: 5px;
+    border: 1px solid #6db674;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    outline: none;
+}
+
+.contact-form textarea:focus,
+.contact-form input:focus {
+    border: 2px solid #6db674;
+    box-shadow:
+        rgba(50, 50, 93, 0.25) 0px 6px 12px -2px,
+        rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+}
+
+.contact-btn {
+    padding: 14px;
+    background-color: #559554;
+    color: #fff;
+    border: none;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 5px;
+    transition: 0.5s ease-in;
+}
+
+.contact-btn:hover {
+    background-color: #6db674;
+    box-shadow:
+        rgba(50, 50, 93, 0.25) 0px 6px 12px -2px,
+        rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #538183;
+    padding: 24px;
+    color: #fff;
+    margin-top: 48px;
+}
+
+
+@keyframes logo {
+    0% {
+        transform: rotate(0);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
